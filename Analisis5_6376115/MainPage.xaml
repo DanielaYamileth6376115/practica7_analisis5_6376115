@@ -1,0 +1,31 @@
+﻿<FlyoutPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            x:Class="Analisis5_6376115.MainPage">
+
+    <FlyoutPage.Flyout>
+        <ContentPage Title="Poema">
+            <ScrollView Padding="20">
+                <Label Text="Cierro los ojos y el mundo entero se derrumba;&#10;abro los párpados y todo nace de nuevo.&#10;(Creo que te inventé dentro de mi cabeza.)&#10;&#10;Las estrellas se van de vals en rojo y azul,&#10;y una negrura arbitraria galopa:&#10;cierro los ojos y el mundo entero se derrumba.&#10;&#10;Soñé que me embrujabas en la cama&#10;y me cantabas lunática, me besabas hasta la locura.&#10;(Creo que te inventé dentro de mi cabeza.)&#10;&#10;Dios cae del cielo, el fuego del infierno se apaga:&#10;salen los serafines y los hombres de Satán:&#10;cierro los ojos y el mundo entero se derrumba.&#10;&#10;Imaginé que volverías, como dijiste,&#10;pero envejezco y olvido tu nombre.&#10;(Creo que te inventé dentro de mi cabeza.)&#10;&#10;Debí haber amado a un pájaro trueno en su lugar;&#10;al menos cuando llega la primavera, rugen de vuelta.&#10;Cierro los ojos y el mundo entero se derrumba.&#10;(Creo que te inventé dentro de mi cabeza.)" 
+                       HorizontalOptions="Center" />
+            </ScrollView>
+        </ContentPage>
+    </FlyoutPage.Flyout>
+
+    <FlyoutPage.Detail>
+        <NavigationPage>
+            <x:Arguments>
+                <ContentPage Title="Información">
+                    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                        <Label Text="Canción de amor de la joven loca" 
+                               FontSize="24" 
+                               FontAttributes="Bold"/>
+                        <Label Text="Sylvia Plath" 
+                               FontSize="18" 
+                               FontAttributes="Italic" 
+                               HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </ContentPage>
+            </x:Arguments>
+        </NavigationPage>
+    </FlyoutPage.Detail>
+</FlyoutPage>
